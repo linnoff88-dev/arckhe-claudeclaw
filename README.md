@@ -1,3 +1,5 @@
+**Idiomas:** [Português](README.pt.md)
+
 [![arckhe-claudeclaw — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudeclaw/)
 
 # Rewriting Project Claw Code
